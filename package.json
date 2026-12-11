@@ -48,11 +48,11 @@
   },
   "homepage": "https://phun-ky.net/",
   "devDependencies": {
-    "@markdoc/markdoc": "^0.5.13",
+    "@markdoc/markdoc": "^0.5.14",
     "axe-core": "^4.14.1",
     "eslint": "^10.13.0",
     "eslint-config-phun-ky": "^3.0.3",
-    "fast-check": "^4.10.3",
+    "fast-check": "^4.11.0",
     "git-cz": "^4.9.0",
     "globals": "^17.14.0",
     "htmlparser2": "^12.0.0",
